@@ -5,7 +5,7 @@ const root = process.cwd();
 const output = path.join(root, "dist");
 const domain = "https://www.visionsleadershipclc.com";
 const pages = {
-  "index.html": ["", "Visions Leadership Consultant and Life Coach", "Clear course access, transitional-health guidance, travel, events, and published work from Monique Foster."],
+  "index.html": ["", "Visions Leadership Consultant and Life Coach", "Course access, coaching, travel, and community fundraising from Monique Foster."],
   "course.html": ["course.html", "Anger Management & Emotional Healing Program | Visions", "Individual and organization access to the seven-module Anger Management & Emotional Healing Program."],
   "travel.html": ["travel.html", "Dare to Dream Travel | Visions CLC", "Explore travel planning for individuals and groups with Dare to Dream Travel."],
   "transitional-health.html": ["transitional-health.html", "Transitional Health | Visions CLC", "Practical transitional-health guidance for changing health, home, and daily-life needs."],

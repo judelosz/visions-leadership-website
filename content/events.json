@@ -2,8 +2,8 @@
   "events": [
     {
       "id": "pink-purple-out-2026",
-      "status": "current",
-      "showOnHome": true,
+      "status": "archive",
+      "showOnHome": false,
       "sortOrder": 1,
       "title": "Pink & Purple Out Tea",
       "summary": "Survivor voices, community leaders, and conversations about healing.",
